@@ -62,6 +62,7 @@ const MembershipDues: React.FC = () => {
   const [selectedTier, setSelectedTier] = useState<MembershipTier>('family');
   const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>('card');
   const [step, setStep] = useState<'select' | 'info' | 'payment' | 'confirm'>('select');
+  console.log(setStep, step)
   const [form, setForm] = useState<FormData>({
     firstName: '', lastName: '', email: '', phone: '',
     address: '', city: '', state: 'ME', zip: '',
