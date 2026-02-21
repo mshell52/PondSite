@@ -1,0 +1,401 @@
+.section {
+  background: #f5f0e8;
+  padding: 6rem 0;
+}
+
+.container {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.eyebrow {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #2d6a4f;
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: #1a2e1a;
+  margin: 0 0 0.75rem;
+}
+
+.subtitle {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.05rem;
+  color: #5a7a5a;
+  margin: 0;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 480px;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+/* Tier cards */
+.stepTitle {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 1rem;
+  color: #1a2e1a;
+  margin: 0 0 1.25rem;
+  letter-spacing: 0.05em;
+}
+
+.tierGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.tierCard {
+  background: white;
+  border: 2px solid #ddd8cc;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.tierCard:hover {
+  border-color: #2d6a4f;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(45, 106, 79, 0.12);
+}
+
+.tierSelected {
+  border-color: #2d6a4f !important;
+  background: #f0f8f4 !important;
+  box-shadow: 0 4px 16px rgba(45, 106, 79, 0.15) !important;
+}
+
+.tierTop {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 0.25rem;
+}
+
+.tierLabel {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a2e1a;
+}
+
+.tierPrice {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #2d6a4f;
+  line-height: 1;
+}
+
+.tierDollar {
+  font-size: 0.9rem;
+  vertical-align: super;
+}
+
+.tierPer {
+  font-size: 0.7rem;
+  color: #7a9a7a;
+  font-family: 'Lora', Georgia, serif;
+}
+
+.tierDesc {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.82rem;
+  color: #7a8a7a;
+  margin: 0 0 0.5rem;
+}
+
+.tierPerks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.tierPerks li {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.8rem;
+  color: #4a5a4a;
+  display: flex;
+  gap: 0.4rem;
+}
+
+.tierPerks li span {
+  color: #2d6a4f;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* Form panel */
+.formPanel {
+  background: white;
+  border-radius: 12px;
+  padding: 2.5rem;
+  box-shadow: 0 4px 24px rgba(26, 46, 26, 0.1);
+}
+
+.orderSummary {
+  background: #f0f8f4;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.95rem;
+  color: #3a4a3a;
+  padding: 0.3rem 0;
+}
+
+.summaryTotal {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #1a2e1a;
+  border-top: 1px solid #c8e0d4;
+  margin-top: 0.5rem;
+  padding-top: 0.75rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-width: 0;
+}
+
+.field span {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.8rem;
+  color: #5a7a5a;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.field input {
+  border: 1.5px solid #ddd8cc;
+  border-radius: 6px;
+  padding: 0.7rem 0.9rem;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.95rem;
+  color: #1a2e1a;
+  background: #fdfbf8;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+  width: 100%;
+  min-width: 0;
+}
+
+.field input:focus {
+  border-color: #2d6a4f;
+  box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.12);
+}
+
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.row3 {
+  display: grid;
+  grid-template-columns: 2fr 0.7fr 1fr;
+  gap: 0.5rem;
+}
+
+.paymentTitle {
+  margin-top: 0.5rem;
+}
+
+.paymentToggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.toggleBtn {
+  background: #f5f0e8;
+  border: 1.5px solid #ddd8cc;
+  border-radius: 6px;
+  padding: 0.7rem 1rem;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.85rem;
+  color: #5a6a5a;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+}
+
+.toggleBtn:hover {
+  border-color: #2d6a4f;
+  color: #2d6a4f;
+}
+
+.toggleActive {
+  background: #f0f8f4;
+  border-color: #2d6a4f;
+  color: #1a4a35;
+  font-weight: 600;
+}
+
+.cardFields {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.secureNote {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.78rem;
+  color: #7a9a7a;
+  text-align: center;
+  margin: 0;
+}
+
+.checkInstructions {
+  background: #f0f8f4;
+  border-radius: 8px;
+  padding: 1.5rem;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.9rem;
+  color: #3a4a3a;
+  line-height: 1.65;
+}
+
+.checkInstructions p { margin: 0 0 0.75rem; }
+.checkInstructions p:last-child { margin-bottom: 0; }
+
+.checkAddress {
+  background: white;
+  border-left: 3px solid #2d6a4f;
+  padding: 1rem 1.25rem;
+  border-radius: 0 6px 6px 0;
+  margin: 0.75rem 0;
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.submitBtn {
+  margin-top: 0.5rem;
+  background: #2d6a4f;
+  color: #f5f0e8;
+  border: none;
+  border-radius: 6px;
+  padding: 1rem 2rem;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: all 0.25s;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(45, 106, 79, 0.3);
+}
+
+.submitBtn:hover {
+  background: #1a4a35;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(45, 106, 79, 0.35);
+}
+
+/* Success state */
+.success {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.successIcon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+}
+
+.success h2 {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 2rem;
+  color: #1a2e1a;
+  margin-bottom: 1rem;
+}
+
+.success p {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.05rem;
+  color: #4a5a4a;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.successSub {
+  font-size: 0.95rem !important;
+  color: #7a9a7a !important;
+}
+
+.btnPrimary {
+  margin-top: 1rem;
+  background: #2d6a4f;
+  color: #f5f0e8;
+  border: none;
+  border-radius: 6px;
+  padding: 0.85rem 2rem;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btnPrimary:hover {
+  background: #1a4a35;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1000px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .tierGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .row2, .row3 {
+    grid-template-columns: 1fr;
+  }
+
+  .paymentToggle {
+    grid-template-columns: 1fr;
+  }
+}

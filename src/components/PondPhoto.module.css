@@ -1,0 +1,55 @@
+.section {
+  background: #1a2e1a;
+}
+
+.photoWrapper {
+  width: 100%;
+  line-height: 0;
+  overflow: hidden;
+  max-height: 600px;
+}
+
+.pondSvg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.caption {
+  background: #1a2e1a;
+  padding: 3.5rem 2rem;
+  text-align: center;
+}
+
+.captionInner {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+blockquote {
+  font-family: 'Lora', Georgia, serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+  font-style: italic;
+  color: rgba(245, 240, 232, 0.85);
+  line-height: 1.75;
+  margin: 0 0 1.25rem;
+  quotes: "\201C" "\201D";
+}
+
+blockquote::before {
+  content: open-quote;
+  font-size: 3rem;
+  color: #2d6a4f;
+  line-height: 0;
+  vertical-align: -0.5rem;
+  margin-right: 0.2rem;
+  font-family: Georgia, serif;
+}
+
+cite {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  color: rgba(245, 240, 232, 0.45);
+  font-style: normal;
+}
